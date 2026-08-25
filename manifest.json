@@ -2,7 +2,7 @@
     "id": "cmspro.petgarden",
     "name": "家园共育宠物园",
     "description": "家园共育场景下的宠物养成、积分、商店、任务、彩蛋系统",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "require": {
         "php": ">=8.3",
         "cmspro": ">=5.0.0"
